@@ -1,0 +1,298 @@
+{
+  "students": [
+    {
+      "name": "Arjun Mehta111",
+      "marks": "100",
+      "email": "arjun7@gmail.com",
+      "course": "BCA",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "name": "Priya Nair",
+      "email": "priya8@gmail.com",
+      "course": "BCA",
+      "marks": 76
+    },
+    {
+      "id": "10",
+      "name": "Pooja Mishra",
+      "email": "pooja10@gmail.com",
+      "course": "BCA",
+      "marks": 80
+    },
+    {
+      "id": "11",
+      "name": "Rohit Kumar",
+      "email": "rohit11@gmail.com",
+      "course": "BTech",
+      "marks": 97
+    },
+    {
+      "id": "12",
+      "name": "Anjali Roy",
+      "email": "anjali12@gmail.com",
+      "course": "BTech",
+      "marks": 82
+    },
+    {
+      "id": "13",
+      "name": "Manish Das",
+      "email": "manish13@gmail.com",
+      "course": "BTech",
+      "marks": 74
+    },
+    {
+      "id": "15",
+      "name": "Deepak Singh",
+      "email": "deepak15@gmail.com",
+      "course": "BTech",
+      "marks": 92
+    },
+    {
+      "id": "16",
+      "name": "Nikita Jain",
+      "email": "nikita16@gmail.com",
+      "course": "BTech",
+      "marks": 70
+    },
+    {
+      "id": "17",
+      "name": "Yash Thakur",
+      "email": "yash17@gmail.com",
+      "course": "BTech",
+      "marks": 85
+    },
+    {
+      "id": "18",
+      "name": "Ishita Paul",
+      "email": "ishita18@gmail.com",
+      "course": "BTech",
+      "marks": 77
+    },
+    {
+      "id": "19",
+      "name": "Harsh Agarwal",
+      "email": "harsh19@gmail.com",
+      "course": "BTech",
+      "marks": 68
+    },
+    {
+      "id": "20",
+      "name": "Tanvi Kapoor",
+      "email": "tanvi20@gmail.com",
+      "course": "BTech",
+      "marks": 81
+    },
+    {
+      "id": "21",
+      "name": "Aditya Malhotra",
+      "email": "aditya21@gmail.com",
+      "course": "MBA",
+      "marks": 96
+    },
+    {
+      "id": "22",
+      "name": "Sonal Arora",
+      "email": "sonal22@gmail.com",
+      "course": "MBA",
+      "marks": 88
+    },
+    {
+      "id": "23",
+      "name": "Varun Bansal",
+      "email": "varun23@gmail.com",
+      "course": "MBA",
+      "marks": 79
+    },
+    {
+      "id": "24",
+      "name": "Megha Sinha",
+      "email": "megha24@gmail.com",
+      "course": "MBA",
+      "marks": 90
+    },
+    {
+      "id": "25",
+      "name": "Kunal Desai",
+      "email": "kunal25@gmail.com",
+      "course": "MBA",
+      "marks": 84
+    },
+    {
+      "id": "26",
+      "name": "Shreya Iyer",
+      "email": "shreya26@gmail.com",
+      "course": "MBA",
+      "marks": 73
+    },
+    {
+      "id": "27",
+      "name": "Abhishek Rao",
+      "email": "abhishek27@gmail.com",
+      "course": "MBA",
+      "marks": 87
+    },
+    {
+      "id": "28",
+      "name": "Ritika Sen",
+      "email": "ritika28@gmail.com",
+      "course": "MBA",
+      "marks": 76
+    },
+    {
+      "id": "29",
+      "name": "Siddharth Jain",
+      "email": "sid29@gmail.com",
+      "course": "MBA",
+      "marks": 69
+    },
+    {
+      "id": "30",
+      "name": "Pallavi Ghosh",
+      "email": "pallavi30@gmail.com",
+      "course": "MBA",
+      "marks": 82
+    },
+    {
+      "id": "31",
+      "name": "Mohit Tiwari",
+      "email": "mohit31@gmail.com",
+      "course": "BBA",
+      "marks": 95
+    },
+    {
+      "id": "32",
+      "name": "Komal Shah",
+      "email": "komal32@gmail.com",
+      "course": "BBA",
+      "marks": 83
+    },
+    {
+      "id": "33",
+      "name": "Nitin Yadav",
+      "email": "nitin33@gmail.com",
+      "course": "BBA",
+      "marks": 71
+    },
+    {
+      "id": "34",
+      "name": "Aarti Kulkarni",
+      "email": "aarti34@gmail.com",
+      "course": "BBA",
+      "marks": 89
+    },
+    {
+      "id": "35",
+      "name": "Ramesh Pillai",
+      "email": "ramesh35@gmail.com",
+      "course": "BBA",
+      "marks": 76
+    },
+    {
+      "id": "36",
+      "name": "Divya Menon",
+      "email": "divya36@gmail.com",
+      "course": "BBA",
+      "marks": 80
+    },
+    {
+      "id": "37",
+      "name": "Lakshay Arora",
+      "email": "lakshay37@gmail.com",
+      "course": "BBA",
+      "marks": 68
+    },
+    {
+      "id": "38",
+      "name": "Tanya Bhatia",
+      "email": "tanya38@gmail.com",
+      "course": "BBA",
+      "marks": 74
+    },
+    {
+      "id": "39",
+      "name": "Saurabh Mishra",
+      "email": "saurabh39@gmail.com",
+      "course": "BBA",
+      "marks": 85
+    },
+    {
+      "id": "40",
+      "name": "Isha Choudhary",
+      "email": "isha40@gmail.com",
+      "course": "BBA",
+      "marks": 78
+    },
+    {
+      "id": "41",
+      "name": "Kartik Anand",
+      "email": "kartik41@gmail.com",
+      "course": "MCA",
+      "marks": 99
+    },
+    {
+      "id": "42",
+      "name": "Payal Sethi",
+      "email": "payal42@gmail.com",
+      "course": "MCA",
+      "marks": 88
+    },
+    {
+      "id": "43",
+      "name": "Ankit Pandey",
+      "email": "ankit43@gmail.com",
+      "course": "MCA",
+      "marks": 79
+    },
+    {
+      "id": "44",
+      "name": "Shruti Nanda",
+      "email": "shruti44@gmail.com",
+      "course": "MCA",
+      "marks": 91
+    },
+    {
+      "id": "45",
+      "name": "Raghav Khanna",
+      "email": "raghav45@gmail.com",
+      "course": "MCA",
+      "marks": 84
+    },
+    {
+      "id": "46",
+      "name": "Monika Reddy",
+      "email": "monika46@gmail.com",
+      "course": "MCA",
+      "marks": 73
+    },
+    {
+      "id": "47",
+      "name": "Akash Dutta",
+      "email": "akash47@gmail.com",
+      "course": "MCA",
+      "marks": 86
+    },
+    {
+      "id": "48",
+      "name": "Bhavna Joshi",
+      "email": "bhavna48@gmail.com",
+      "course": "MCA",
+      "marks": 77
+    },
+    {
+      "id": "49",
+      "name": "Naveen Shetty",
+      "email": "naveen49@gmail.com",
+      "course": "MCA",
+      "marks": 69
+    },
+    {
+      "id": "50",
+      "name": "Garima Saxena",
+      "email": "garima50@gmail.com",
+      "course": "MCA",
+      "marks": 82
+    }
+  ]
+}
