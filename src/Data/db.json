@@ -1,25 +1,11 @@
 {
   "students": [
     {
-      "name": "Arjun Mehta111",
-      "marks": "100",
-      "email": "arjun7@gmail.com",
-      "course": "BCA",
-      "id": "7"
-    },
-    {
       "id": "8",
       "name": "Priya Nair",
       "email": "priya8@gmail.com",
       "course": "BCA",
       "marks": 76
-    },
-    {
-      "id": "10",
-      "name": "Pooja Mishra",
-      "email": "pooja10@gmail.com",
-      "course": "BCA",
-      "marks": 80
     },
     {
       "id": "11",
@@ -69,13 +55,6 @@
       "email": "ishita18@gmail.com",
       "course": "BTech",
       "marks": 77
-    },
-    {
-      "id": "19",
-      "name": "Harsh Agarwal",
-      "email": "harsh19@gmail.com",
-      "course": "BTech",
-      "marks": 68
     },
     {
       "id": "20",
@@ -141,13 +120,6 @@
       "marks": 76
     },
     {
-      "id": "29",
-      "name": "Siddharth Jain",
-      "email": "sid29@gmail.com",
-      "course": "MBA",
-      "marks": 69
-    },
-    {
       "id": "30",
       "name": "Pallavi Ghosh",
       "email": "pallavi30@gmail.com",
@@ -195,13 +167,6 @@
       "email": "divya36@gmail.com",
       "course": "BBA",
       "marks": 80
-    },
-    {
-      "id": "37",
-      "name": "Lakshay Arora",
-      "email": "lakshay37@gmail.com",
-      "course": "BBA",
-      "marks": 68
     },
     {
       "id": "38",
@@ -293,6 +258,83 @@
       "email": "garima50@gmail.com",
       "course": "MCA",
       "marks": 82
+    },
+    {
+      "id": "7486",
+      "email": "Anita34@gmail.com",
+      "name": "Anita",
+      "course": "B.Tech",
+      "marks": "122"
+    },
+    {
+      "id": "6435",
+      "email": "sunita657@gmail.com",
+      "name": "Sunita",
+      "course": "BCA",
+      "marks": "12222"
+    },
+    {
+      "id": "4590",
+      "email": "sunita657@gmail.com",
+      "name": "Priya Nair",
+      "course": "B.Tech",
+      "marks": "12222"
+    },
+    {
+      "id": "1c30",
+      "email": "sunita657@gmail.com",
+      "name": "Priya Nair",
+      "course": "BCA",
+      "marks": "12222"
+    },
+    {
+      "id": "d504",
+      "email": "sunita657@gmail.com",
+      "name": "Priya Nair",
+      "course": "",
+      "marks": "12222"
+    },
+    {
+      "id": "c357",
+      "email": "priya888888@gmail.com",
+      "name": "Priya Nair",
+      "course": "B.Tech",
+      "marks": "767777"
+    },
+    {
+      "id": "1d5d",
+      "email": "priya8@gmail.com",
+      "name": "Priya Nair",
+      "course": "BCA",
+      "marks": "76"
+    },
+    {
+      "id": "36be",
+      "email": "priya88888@gmail.com",
+      "name": "Priya Nair",
+      "course": "BCA",
+      "marks": "76"
+    },
+    {
+      "id": "2f68",
+      "email": "priya88888@gmail.com",
+      "name": "Priya Nair",
+      "course": "B.Tech",
+      "marks": "762222222222222"
+    },
+    {
+      "id": "8436",
+      "email": "priya8@gmail.com",
+      "name": "Priya Nair",
+      "course": "B.Tech",
+      "marks": "76"
+    },
+    {
+      "id": "8046",
+      "email": "Anita34@gmail.com",
+      "name": "Neha Gupta",
+      "course": "B.Tech",
+      "marks": "88"
     }
   ]
 }

@@ -2,12 +2,13 @@ import React from 'react'
 import Header from '../Others/Header'
 import TotalNoStudent from '../Others/TotalNoStudent'
 import CoursesList from '../Others/CoursesList'
-const DashBoard = ({Data}) => {
+const DashBoard = ({Data,setuser}) => {
   return (
     <div>
-         <Header />
+         <Header setuser={setuser} />
       <TotalNoStudent data={Data}/>
       <CoursesList data={Data}/>
+    
     </div>
   )
 }

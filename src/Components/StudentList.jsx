@@ -1,58 +1,148 @@
 import React from "react";
 import Header from "../Others/Header";
 import { Link } from "react-router-dom";
-import Edit from "../Others/Edit";
+import { toast } from "react-toastify";
+
 const StudentList = ({ Data }) => {
-    async function DeleteStudent(id){
-      console.log(id)
-        const url = "http://localhost:3000/students"
-        let response = await fetch(url + "/" +id ,{
-          method:"delete"
-        })
-        response = await  response.json()
-        console.log(response)
-          if(response){
-            alert("Student is Deleted")
-          }
+  const SortData = Data.sort((a, b) => a.marks - b.marks);
+
+  function ConfirmDeleteStudent(id) {
+    const confirmDelete = window.confirm(
+      "Are you sure want to delete this student"
+    );
+    if (confirmDelete) {
+      DeleteStudent(id);
     }
-    function EditStudentData(id,item){
-console.log(id);       
+  }
+
+  async function DeleteStudent(id) {
+    const url = "http://localhost:3000/students";
+    let response = await fetch(url + "/" + id, {
+      method: "delete",
+    });
+    response = await response.json();
+    if (response) {
+      toast.success("Student Deleted Successfully");
     }
+  }
+
   return (
-    <div>
+    <div style={{ background: "#f4f6f9", minHeight: "100vh", padding: "20px" }}>
       <Header />
-      <h1>Student List Page</h1>
-      <table border="1" cellPadding="10" cellSpacing="0">
-        <thead>
-          <tr>
-            <th>Name</th>
-            <th>Course</th>
-            <th>Marks</th>
-            <th>Email</th>
-            <th>Edit</th>
-            <th>Delete</th>
-          </tr>
-        </thead>
-        <tbody>
-          {Data &&
-            Data.map((item, index) => (
-              <tr key={index}>
-                <td>{item.name}</td>
-                <td>{item.course}</td>
-                <td>{item.marks}</td>
-                <td>{item.email}</td>
-                <td>
-                <Link to={"/DashBoard/StudentList/Edit/"+ item.id} onClick={()=>EditStudentData(item.id,item)} >Edit</Link>
-                </td>
-                <td>
-                  <button onClick={()=>DeleteStudent(item.id)}>Delete</button>
-                </td>
-              </tr>
-            ))}
-        </tbody>
-      </table>
+
+      <h1
+        style={{
+          textAlign: "center",
+          marginBottom: "20px",
+          color: "#333",
+          fontWeight: "600",
+        }}
+      >
+        📚 Student List
+      </h1>
+
+      <div
+        style={{
+          maxWidth: "1000px",
+          margin: "0 auto",
+          background: "white",
+          padding: "20px",
+          borderRadius: "10px",
+          boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
+        }}
+      >
+        <table
+          style={{
+            width: "100%",
+            borderCollapse: "collapse",
+            textAlign: "center",
+          }}
+        >
+          <thead>
+            <tr style={{ backgroundColor: "#2c3e50", color: "white" }}>
+              <th style={thStyle}>Name</th>
+              <th style={thStyle}>Course</th>
+              <th style={thStyle}>Marks</th>
+              <th style={thStyle}>Email</th>
+              <th style={thStyle}>Edit</th>
+              <th style={thStyle}>Delete</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {SortData &&
+              SortData.map((item, index) => (
+                <tr
+                  key={index}
+                  style={{
+                    backgroundColor: index % 2 === 0 ? "#f9f9f9" : "white",
+                  }}
+                >
+                  <td style={tdStyle}>{item.name}</td>
+                  <td style={tdStyle}>{item.course}</td>
+                  <td style={tdStyle}>{item.marks}</td>
+                  <td style={tdStyle}>{item.email}</td>
+
+                  <td style={tdStyle}>
+                    <Link
+                      to={"/DashBoard/StudentList/Edit/" + item.id}
+                      style={{
+                        textDecoration: "none",
+                        background: "#3498db",
+                        color: "white",
+                        padding: "6px 12px",
+                        borderRadius: "5px",
+                        fontSize: "14px",
+                      }}
+                    >
+                      Edit
+                    </Link>
+                  </td>
+
+                  <td style={tdStyle}>
+                    <button
+                      onClick={() => ConfirmDeleteStudent(item.id)}
+                      style={{
+                        background: "#e74c3c",
+                        color: "white",
+                        border: "none",
+                        padding: "6px 12px",
+                        borderRadius: "5px",
+                        cursor: "pointer",
+                        fontSize: "14px",
+                      }}
+                    >
+                      Delete
+                    </button>
+                  </td>
+                </tr>
+              ))}
+          </tbody>
+        </table>
+      </div>
+       <div style={{ textAlign: "center", marginTop: "25px" }}>
+        <Link to="/DashBoard" style={dashboardBtn}>
+          ← Go To Dashboard
+        </Link>
+      </div>
     </div>
   );
+};
+const dashboardBtn = {
+  textDecoration: "none",
+  background: "#2c3e50",
+  color: "white",
+  padding: "8px 18px",
+  borderRadius: "8px",
+  fontWeight: "500",
+};
+const thStyle = {
+  padding: "12px",
+  fontWeight: "500",
+};
+
+const tdStyle = {
+  padding: "10px",
 };
 
 export default StudentList;
